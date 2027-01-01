@@ -1,0 +1,30 @@
+{
+  "scope": "Experimental source-only snapshot for offline inspection.",
+  "packaging": [
+    "Includes Python code, synthetic tests, documentation, configuration examples and dependency metadata only.",
+    "Omits live configuration, channel identity, historical records, credentials, voice data, assets, dependencies and model files.",
+    "Uses ASG display labels, an unconfigured narrator label and separate ASG storage defaults. The token-path override is ASG_YOUTUBE_TOKEN. No data migration is provided."
+  ],
+  "safety_controls": [
+    "Feed ingestion, automatic selection, discovery, editorial requests, remote photos and YouTube operations default to disabled.",
+    "Feed handling checks destinations and limits responses. Explicit invalid feed configuration cannot silently activate built-in feeds.",
+    "Editorial checks cover event format and textual evidence. A human must check facts, source independence, permissions and attribution.",
+    "Remote photos require a configured HTTPS contact URL. The authorization flow requires privacy and terms URLs, operator opt-in and a configured channel.",
+    "The publication path requires a current eligibility callback and checks channel history. Synthetic tests exercise holds and mocked transitions."
+  ],
+  "source_files_with_export_label_or_path_edits": [
+    "source/edition_cadence.py",
+    "source/news_auto_queue.py",
+    "source/newsroom.py",
+    "source/server_authorize.py",
+    "source/server_newsroom.py",
+    "source/server_photos.py",
+    "source/server_playlist.py",
+    "source/server_produce.py",
+    "source/server_publish.py",
+    "source/server_render.py",
+    "source/server_voice.py",
+    "source/server_worker.py"
+  ],
+  "verification": "SOURCE_MANIFEST.json records the exact source files. Run verify_source.py before using the offline instructions in SETUP.md."
+}

@@ -1,0 +1,2 @@
+# Byte-preserved archival release: do not normalize line endings on add, checkout or archive.
+* -text -ident

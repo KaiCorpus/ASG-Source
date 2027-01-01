@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "file": "source/edition_cadence.py",
+      "sha256": "4cbb59bb2bbb8ba6a94f25d148c4de34b955abb093463f15188043abc709a602",
+      "bytes": 7450,
+      "redacted": []
+    },
+    {
+      "file": "source/news_auto_queue.py",
+      "sha256": "f4d23f580e87652947c91bcdb5f3557c37fa94c5ad4c0042a88108539142a5f3",
+      "bytes": 56486,
+      "redacted": [
+        "DEFAULT_COVERED_IDS",
+        "DEFAULT_COVERED_TITLES"
+      ]
+    },
+    {
+      "file": "source/newsroom.py",
+      "sha256": "12d27e7a8534d92e9b9998d7067f4a65468ffa92416b64b6b8656e4a9edd51d3",
+      "bytes": 58725,
+      "redacted": []
+    },
+    {
+      "file": "source/server_authorize.py",
+      "sha256": "031d7188310550b92d59d928b2ffc18514019488cc62453e308fa7c812254333",
+      "bytes": 11317,
+      "redacted": []
+    },
+    {
+      "file": "source/server_newsroom.py",
+      "sha256": "736d700a69f14ff3ea2f9f583196cfcad67fc6a7c57a18ba994c84c496fdf93f",
+      "bytes": 4655,
+      "redacted": []
+    },
+    {
+      "file": "source/server_photos.py",
+      "sha256": "d128a62c76c6984164824f12b3f6d55937edf5bad7728d146961942545a6bab8",
+      "bytes": 22096,
+      "redacted": []
+    },
+    {
+      "file": "source/server_playlist.py",
+      "sha256": "8c3663b6174c187195d8e9e5f4e3c7a75db9ecf3d3e93d6920e149d8c5d9bd05",
+      "bytes": 6122,
+      "redacted": []
+    },
+    {
+      "file": "source/server_presentation.py",
+      "sha256": "5015df5da5ca84f219b052b56b33a20e030f35ebbc789fffe9f606984f4d37a0",
+      "bytes": 2673,
+      "redacted": []
+    },
+    {
+      "file": "source/server_produce.py",
+      "sha256": "c92f46787516c42491338396a765d16e716f25a1bdec1fb12cc271921471166e",
+      "bytes": 36635,
+      "redacted": []
+    },
+    {
+      "file": "source/server_publish.py",
+      "sha256": "743412b2a298af647730f23694ed305610805b05e44e4eddf50ce8a9b9f31242",
+      "bytes": 30232,
+      "redacted": [
+        "CHANNEL_ID"
+      ]
+    },
+    {
+      "file": "source/server_render.py",
+      "sha256": "4cdfaae9e231f80c42d1f7804537ae70afdc69fe0af91c27ec428f453dbbf891",
+      "bytes": 18341,
+      "redacted": []
+    },
+    {
+      "file": "source/server_voice.py",
+      "sha256": "87a2b2b48a8f073e4342cb6eb2b5639cec3706c23d87889aa0b824e6135a1614",
+      "bytes": 7597,
+      "redacted": [
+        "REFERENCE_SHA256",
+        "REFERENCE_FILE",
+        "REFERENCE_TEXT",
+        "PROFILE.voice"
+      ]
+    },
+    {
+      "file": "source/server_worker.py",
+      "sha256": "3aee5f99223ea14c4bdeac9ccd46e8a071d6e4e229e38ebab997d67c08178669",
+      "bytes": 17170,
+      "redacted": [
+        "ACCOUNT"
+      ]
+    }
+  ],
+  "scope": "Experimental ASG source archive. Covers the 13 Python files in source/. Redacted lists identify withheld configuration fields. See RELEASE_CHANGES.json for the export changes."
+}

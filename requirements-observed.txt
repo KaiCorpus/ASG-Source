@@ -1,0 +1,13 @@
+# Historical observations only. Do not install this file as a single environment.
+# The separate base lock pins one CPython 3.12 Linux x86-64 Pillow wheel.
+Pillow==13.0.0
+
+# Separate, pre-existing CPU voice environment. Incomplete and unverified from scratch.
+numpy==2.5.5
+soundfile==0.14.0
+torch==2.7.1+cpu
+qwen-tts==0.1.1
+
+# System dependencies for offline rendering include FFmpeg, FFprobe, DejaVu and tzdata.
+# The real editorial CLI and voice runtime are outside the offline test scope.
+# town_backend is absent and pertains to the unsupported legacy path only.
